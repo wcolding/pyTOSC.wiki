@@ -1,0 +1,10 @@
+## `-u, --unpack`
+Unpacks the target `.tosc` file specified by the `UnpackTarget` in `config.ini`. The resulting files include a project XML and any Lua scripts attached to objects. If the root node of the file contains a string property named `projectName`, that will be used to name the XML, e.g.:
+```xml
+<property type="s">
+  <key>projectName</key>
+  <value>My Fun Project</value>
+</property>
+``` 
+
+Otherwise, the file will be named `default.xml`.
