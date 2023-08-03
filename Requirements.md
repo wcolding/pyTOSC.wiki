@@ -1,0 +1,1 @@
+Python 3.10+ is required to build/unpack files with pyTOSC
