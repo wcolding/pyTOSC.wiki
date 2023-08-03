@@ -8,3 +8,6 @@ Unpacks the target `.tosc` file specified by the `UnpackTarget` in `config.ini`.
 ``` 
 
 Otherwise, the file will be named `default.xml`.
+
+## `-b, --build`
+Packs the target `.xml` file specified by the `BuildXML` in `config.ini`. The result is a `.tosc` file located in the `Build` folder.
