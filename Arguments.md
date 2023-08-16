@@ -1,3 +1,7 @@
+# Arguments
+pyTOSC must be executed with one or more of the following arguments:
+
+
 ## `-u, --unpack`
 Unpacks the target `.tosc` file specified by the `UnpackTarget` in `config.ini`. The resulting files include a project XML and any Lua scripts attached to objects. If the root node of the file contains a string property named `projectName`, that will be used to name the XML, e.g.:
 ```xml
