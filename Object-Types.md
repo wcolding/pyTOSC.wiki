@@ -1,5 +1,14 @@
+The following object types are able to be automatically duplicated by pyTOSC based on the configuration
+
 ## `IterableButton`
-TK TK
+IterableButtons are, as the name suggests, typically buttons that can either be manually configured in `channels.ini` or automated with the `AutoChannels` setting in `mix_layout.ini`. In order to make an iterable button, add the following to the desired node in the XML file:
+```xml
+<property type="i">
+  <key>iterableButton</key>
+  <value>1</value>
+</property>
+```
+Note that pyTOSC will duplicate from this node on build, and remove all but the original on unpacking. A value of 1 tells pyTOSC to not destroy this object while a value of 0 tells it that it is a duplicate. This is for the sake of keeping the repository clean and avoiding tracking UUIDs for each instance.
 
 ## `Autopager`
 TK TK
